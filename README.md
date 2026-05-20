@@ -75,7 +75,7 @@ npm run db:seed
 
 ## Submission Checklist
 
-- Live URL: add your Railway public URL here
-- GitHub repo: add your repository URL here
+- Live URL: https://task-manager-production-a22b.up.railway.app
+- GitHub repo: https://github.com/LaxmanRawatt/task-manager
 - README: included
 - Demo video: record a 2-5 minute walkthrough showing signup/login, project creation, adding a member, creating/assigning tasks, changing status, and dashboard updates
