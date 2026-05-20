@@ -1,0 +1,34 @@
+{
+  "name": "task-manager-rbac",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "concurrently \"npm run server:dev\" \"npm run client:dev\"",
+    "server:dev": "nodemon server/index.js",
+    "client:dev": "vite --host 0.0.0.0",
+    "build": "prisma generate && vite build",
+    "start": "node server/index.js",
+    "db:setup": "node prisma/init.js",
+    "db:seed": "node prisma/seed.js",
+    "test": "node --test"
+  },
+  "dependencies": {
+    "@prisma/client": "^5.22.0",
+    "@vitejs/plugin-react": "^4.3.4",
+    "bcryptjs": "^2.4.3",
+    "concurrently": "^9.1.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.7",
+    "express": "^4.21.2",
+    "jsonwebtoken": "^9.0.2",
+    "prisma": "^5.22.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "vite": "^6.0.3",
+    "zod": "^3.24.1"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.7"
+  }
+}
